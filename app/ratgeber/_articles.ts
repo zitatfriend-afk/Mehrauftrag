@@ -231,6 +231,7 @@ export const ARTICLES: Article[] = [
           "Wenn jemand Elektriker Rodgau oder Gebäudereinigung Frankfurt sucht, entscheidet die lokale Suche bei Google darüber, wer den Auftrag bekommt. Zwei Dinge zahlen darauf ein: ein vollständiges Google-Unternehmensprofil und eine Website, die eindeutig sagt, was Sie machen und wo Sie tätig sind.",
           "Tragen Sie überall dieselben Kontaktdaten ein, exakt gleich geschrieben: Name, Adresse und Telefonnummer. Diese Konsistenz über Website, Google und Branchenverzeichnisse hinweg ist einer der wichtigsten Faktoren für gute lokale Platzierungen.",
         ],
+        link: { label: "Ihre Website taucht bei Google gar nicht auf? So finden Sie den Grund", href: "/ratgeber/website-nicht-bei-google-gefunden" },
       },
       {
         heading: "Die Website muss Vertrauen schaffen und den Anruf leicht machen",
@@ -625,8 +626,8 @@ export const ARTICLES: Article[] = [
     description:
       "Wie Metallbauer, Stahlbauer und Metallverarbeiter an Aufträge kommen: wie die Industrie vergibt, wo Ausschreibungen stehen und was auf die Website gehört.",
     datePublished: "2026-08-11",
-    dateModified: "2026-11-11",
-    readingTime: "10 Min.",
+    dateModified: "2026-12-12",
+    readingTime: "12 Min.",
     intro: [
       "Neue Aufträge im Metallbau kommen über drei Wege: über Stammkunden und Empfehlungen, über Einkäufer, die gezielt nach einem Verfahren oder Bauteil suchen und dabei auf Ihren Betrieb stoßen, und über öffentliche Ausschreibungen. Die wenigsten Industrieaufträge landen auf einem Portal. Dieser Ratgeber zeigt, wie Industrie und Handel Aufträge im Metallbau, im Stahlbau und in der Metallverarbeitung tatsächlich vergeben, welche Nachweise dabei verlangt werden und was davon auf Ihre Website gehört.",
       "Schweißen ist eine Leistung, die kaum jemand beurteilen kann, bevor sie fertig ist. Weder der Industriekunde, der eine Reparatur an einer Anlage braucht, noch der Hausbesitzer, der ein Geländer will, kann von außen erkennen, ob eine Naht sauber ausgeführt wurde. Beide entscheiden deshalb nach dem, was sie sehen können, und das ist heute meistens die Website.",
@@ -690,6 +691,37 @@ export const ARTICLES: Article[] = [
           "Wer öffentliche Aufträge im Stahl- und Metallbau sucht, muss nicht täglich mehrere Portale durchsehen. Viele Vergabeplattformen bieten nach einer kostenlosen Registrierung einen Suchauftrag an: Sie hinterlegen Begriffe wie Stahlbau, Metallbau, Schlosserarbeiten oder Geländer und Ihre Region und bekommen neue Bekanntmachungen per E-Mail. Aufträge oberhalb der EU-Schwellenwerte erscheinen zusätzlich im europäischen Amtsblatt auf ted.europa.eu.",
           "Entscheidend ist die Auswahl. Lesen Sie bei jeder Bekanntmachung zuerst die Eignungsanforderungen und die Frist, bevor Sie die Leistungsbeschreibung durcharbeiten. Viele Ausschreibungen scheiden für einen kleinen Betrieb schon an Umfang, Termin oder geforderter Ausführungsklasse aus, und das sehen Sie in wenigen Minuten.",
           "Nebenbei lohnt der Blick darauf, wer einen Auftrag gewonnen hat. Wer einen größeren Stahlbauauftrag bekommen hat, sucht oft Nachunternehmer für Teilleistungen. Eine kurze, sachliche Anfrage beim Gewinner ist manchmal der leichtere Weg in dasselbe Projekt.",
+        ],
+      },
+      {
+        heading: "Ausschreibungen im Metallbau: welche Leistungen die öffentliche Hand wirklich vergibt",
+        paragraphs: [
+          "Öffentliche Auftraggeber schreiben nicht nach Branchen aus, sondern nach Gewerken. Wer nur nach dem Wort Metallbau sucht, übersieht deshalb einen großen Teil der passenden Bekanntmachungen. Die Leistungen stehen meist unter Schlosserarbeiten, Metallbauarbeiten, Stahlbauarbeiten oder unter Türen und Tore, bei Fassaden auch unter Pfosten-Riegel-Konstruktionen.",
+          "Vergeben werden vor allem Geländer, Treppen und Podeste, Vordächer, Fluchttreppen, Zäune und Toranlagen, Stahlkonstruktionen für Hallen und Anbauten sowie Wartung und Reparatur an bestehenden Anlagen. Gerade die kleineren Lose an Schulen, Kitas, Bauhöfen und Verwaltungsgebäuden passen gut zu Betrieben mit wenigen Mitarbeitern.",
+          "Achten Sie in der Bekanntmachung auf das Wort Fachlos. Größere Bauvorhaben werden oft in einzelne Gewerke aufgeteilt, und das Los für Schlosser- oder Metallbauarbeiten kann für sich allein angeboten werden. Unterscheiden Sie außerdem zwischen Bauleistung und Lieferauftrag: Wer Teile nur fertigt und liefert, fällt unter andere Regeln als ein Betrieb, der auch montiert.",
+          "Für den Suchauftrag auf den Vergabeplattformen haben sich diese Begriffe bewährt:",
+        ],
+        bullets: [
+          "Metallbauarbeiten",
+          "Schlosserarbeiten",
+          "Stahlbauarbeiten",
+          "Geländer und Treppen",
+          "Türen und Tore, Toranlagen",
+          "Zaunanlagen",
+        ],
+      },
+      {
+        heading: "Bundestariftreuegesetz: was Bieter bei Bundesaufträgen seit Mai 2026 zusätzlich zusagen",
+        paragraphs: [
+          "Seit dem 1. Mai 2026 gilt das Bundestariftreuegesetz. Es betrifft Bau- und Dienstleistungsaufträge sowie Konzessionen des Bundes ab einem geschätzten Auftragswert von 50.000 Euro. Reine Lieferaufträge sind nicht erfasst. Aufträge von Ländern und Kommunen richten sich weiter nach dem jeweiligen Landesrecht, viele Länder haben eigene Tariftreueregeln.",
+          "Wer einen solchen Bundesauftrag ausführt, sagt zu, seinen Beschäftigten mindestens die tariflichen Arbeitsbedingungen zu gewähren, die das Bundesarbeitsministerium für die Branche per Rechtsverordnung festlegt. Das betrifft etwa Entlohnung, Urlaub und Ruhezeiten. Die Einhaltung muss dokumentiert und auf Verlangen nachgewiesen werden, und die Pflicht reicht bis zu den Nachunternehmern.",
+          "Für kleinere Metallbaubetriebe heißt das praktisch: Wer als Nachunternehmer eines größeren Stahlbauers an einem Bundesprojekt mitarbeitet, wird nach denselben Bedingungen gefragt. Halten Sie Lohnunterlagen und Arbeitszeitnachweise deshalb so geordnet, dass Sie sie kurzfristig vorlegen können. Wer das sauber zeigen kann, ist für den Hauptauftragnehmer der angenehmere Partner.",
+          "Ob Ihre Website Einkäufern und Generalunternehmern die Fragen beantwortet, bevor sie anrufen, entscheidet oft darüber, ob Sie überhaupt angefragt werden.",
+        ],
+        link: { label: "Website für Schweißbetriebe und Metallbauer, die Aufträge bringt", href: "/webseite-fuer-schweisser" },
+        quellen: [
+          { label: "Bundesregierung: Bundestariftreuegesetz in Kraft", href: "https://www.bundesregierung.de/breg-de/aktuelles/bundestariftreuegesetz-2322044" },
+          { label: "Bundesministerium für Arbeit und Soziales: Das Bundestariftreuegesetz tritt in Kraft", href: "https://www.bmas.de/DE/Service/Presse/Meldungen/2026/das-bundestariftreugesetz-tritt-in-kraft.html" },
         ],
       },
       {
@@ -764,6 +796,14 @@ export const ARTICLES: Article[] = [
         a: "Öffentliche Auftraggeber veröffentlichen auf Vergabeplattformen wie service.bund.de, der e-Vergabe des Bundes, dem Deutschen Vergabeportal und den Portalen der Länder. Industrieaufträge werden dagegen fast nie ausgeschrieben, sondern gezielt bei wenigen bekannten oder online gefundenen Betrieben angefragt.",
       },
       {
+        q: "Unter welchen Begriffen finde ich Metallbau Ausschreibungen?",
+        a: "Öffentliche Auftraggeber schreiben nach Gewerken aus. Suchen Sie deshalb nach Metallbauarbeiten, Schlosserarbeiten, Stahlbauarbeiten, Geländer, Treppen, Türen und Tore sowie Zaunanlagen, jeweils mit Ihrer Region. Bei größeren Bauvorhaben lohnt der Blick auf einzelne Fachlose, die sich für sich allein anbieten lassen.",
+      },
+      {
+        q: "Was bedeutet das Bundestariftreuegesetz für Metallbaubetriebe?",
+        a: "Seit dem 1. Mai 2026 sagen Bieter bei Bau- und Dienstleistungsaufträgen des Bundes ab 50.000 Euro zu, mindestens die vom Bundesarbeitsministerium festgelegten tariflichen Arbeitsbedingungen zu gewähren, und weisen das auf Verlangen nach. Die Pflicht gilt auch für Nachunternehmer. Reine Lieferaufträge sowie Aufträge von Ländern und Kommunen sind nicht erfasst, für sie gilt Landesrecht.",
+      },
+      {
         q: "Brauche ich eine Zertifizierung nach DIN EN 1090, um Aufträge zu bekommen?",
         a: "Für tragende Bauteile aus Stahl und Aluminium ja, weil sie ohne diese Zertifizierung nicht mit CE-Kennzeichnung in Verkehr gebracht werden dürfen. Für Reparaturen, nicht tragende Teile und viele Privataufträge ist sie nicht vorgeschrieben, wird von gewerblichen Kunden aber trotzdem häufig als Nachweis verlangt.",
       },
@@ -808,11 +848,11 @@ export const ARTICLES: Article[] = [
     slug: "lohnschweissen-industrieauftraege",
     category: "Branchen",
     title: "Lohnschweißen: wie Schweißbetriebe an Aufträge aus der Industrie kommen",
-    metaTitle: "Lohnschweißen: Aufträge aus der Industrie | Mehr Auftrag",
+    metaTitle: "Lohnschweißen anbieten: so kommen Sie an Industrieaufträge",
     description:
-      "Wie Lohnschweißer und mobile Schweißbetriebe an Industrieaufträge kommen: wer vergibt, was Einkäufer prüfen und was auf der Website stehen muss.",
+      "Für Lohnschweißer und mobile Schweißbetriebe: wer Lohnschweißarbeiten vergibt, was Einkäufer prüfen und wie Ihre Website Schweißaufträge bringt.",
     datePublished: "2026-09-19",
-    dateModified: "2026-11-11",
+    dateModified: "2026-12-12",
     readingTime: "8 Min.",
     intro: [
       "Lohnschweißen heißt: Der Kunde liefert Zeichnung und oft auch das Material, Sie liefern die Naht. Für kleine Schweißbetriebe und mobile Schweißer ist das der direkteste Weg in die Industrie, weil kein eigenes Produkt und kein Vertrieb nötig sind. Schwierig ist nur der Anfang, denn Schweißaufträge aus der Industrie werden selten öffentlich vergeben.",
@@ -833,6 +873,10 @@ export const ARTICLES: Article[] = [
         links: [
           { label: "Sie suchen selbst einen Lohnschweißer? Ein Beispiel aus unserer Arbeit: der mobile Schweißservice SOROKIN im Sauerland", href: "/referenzen/sorokin-schweissservice" },
         ],
+        hinweis: {
+          text: "Sie bieten selbst Lohnschweißen an? Dann entscheidet oft Ihre Website, ob ein Einkäufer Sie bei seiner Suche überhaupt findet. Wie eine Seite aussieht, die genau dafür gebaut ist, zeigen wir Ihnen an einem Beispiel.",
+          cta: { label: "Website für Lohnschweißer ansehen", href: "/webseite-fuer-schweisser" },
+        },
       },
       {
         heading: "Lohnschweißen, Lohnschweißarbeiten, Schweißen im Lohn: was genau gemeint ist",
@@ -1165,6 +1209,7 @@ export const ARTICLES: Article[] = [
           "Einheitliche Kontaktdaten über Website, Google und Verzeichnisse",
           "Eine schnelle, auf dem Handy einwandfreie Website",
         ],
+        link: { label: "Warum wird meine Website bei Google nicht gefunden? Neun Gründe zum Selbstprüfen", href: "/ratgeber/website-nicht-bei-google-gefunden" },
       },
       {
         heading: "Inhalte, die von KI zitiert werden",
@@ -1678,6 +1723,7 @@ export const ARTICLES: Article[] = [
         paragraphs: [
           "Eine technisch saubere Website ist die Voraussetzung dafür, dass Google und zunehmend auch KI-Systeme wie ChatGPT oder Perplexity Ihren Betrieb verstehen und weiterempfehlen können. Mit strukturierten Daten und klaren Inhalten wird aus der Website eine Quelle, die diese Systeme zitieren, wenn jemand nach einem Anbieter wie Ihnen fragt.",
         ],
+        link: { label: "Bei Google gefunden werden: woran es scheitert und was hilft", href: "/ratgeber/website-nicht-bei-google-gefunden" },
       },
       {
         heading: "Er macht Sie unabhängig von Plattformen",
@@ -1976,17 +2022,35 @@ export const ARTICLES: Article[] = [
     slug: "website-nicht-bei-google-gefunden",
     category: "Grundlagen",
     title: "Warum wird meine Website bei Google nicht gefunden?",
-    metaTitle: "Website wird bei Google nicht gefunden? 9 Gründe und Lösungen",
+    metaTitle: "Website bei Google nicht gefunden? So werden Sie gefunden",
     description:
-      "Ihre Website wird bei Google nicht gefunden? So prüfen Sie, ob Ihre Seite gelistet ist, neun Gründe zum Selbstprüfen und wie Sie bei Google gefunden werden.",
+      "Ihre Website oder Homepage wird bei Google nicht gefunden? Die Kurzantwort, neun Gründe zum Selbstprüfen und Schritt für Schritt, wie Sie bei Google gefunden werden.",
     datePublished: "2026-09-08",
-    dateModified: "2026-11-24",
-    readingTime: "12 Min.",
+    dateModified: "2026-12-12",
+    readingTime: "13 Min.",
     intro: [
       "Die Seite ist fertig, sie ist online, sie sieht gut aus. Sie tippen Ihre Leistung und Ihren Ort bei Google ein und finden alles Mögliche, nur sich selbst nicht.",
       "Das ist einer der häufigsten Anrufe, die wir bekommen, und in den meisten Fällen steckt kein großes Rätsel dahinter, sondern einer von wenigen konkreten Gründen. Dieser Ratgeber geht sie der Reihe nach durch, jeweils mit einer Prüfung, die Sie selbst machen können.",
     ],
     sections: [
+      {
+        heading: "Warum findet Google meine Homepage nicht? Die Kurzantwort",
+        paragraphs: [
+          "Wenn Google Ihre Homepage nicht findet, liegt es fast immer an einem von drei Fällen: Google kennt die Seite noch nicht, die Seite verbietet die Aufnahme selbst, oder sie steht zwar im Index, erscheint für Ihre Suchbegriffe aber so weit hinten, dass niemand sie sieht. Welcher Fall bei Ihnen vorliegt, sehen Sie in wenigen Minuten.",
+          "Die Tabelle zeigt, woran Sie den Fall erkennen und was jeweils hilft. Die ausführliche Erklärung zu jedem Punkt folgt weiter unten.",
+        ],
+        tabelle: {
+          kopf: ["Was Sie sehen", "Wahrscheinliche Ursache", "Was hilft"],
+          zeilen: [
+            ["site:ihre-adresse.de zeigt kein Ergebnis", "Google kennt die Seite nicht oder darf sie nicht aufnehmen", "noindex und robots.txt prüfen, Sitemap in der Search Console einreichen"],
+            ["Die Seite ist erst wenige Wochen online", "Google hat sie noch nicht abgerufen", "In der Search Console die Indexierung beantragen, Links von bekannten Seiten setzen"],
+            ["Bei Suche nach dem Firmennamen gefunden, bei der Leistung nicht", "Es fehlt eine eigene Seite zur Leistung", "Für jede wichtige Leistung eine eigene Seite mit Leistung und Ort anlegen"],
+            ["Die Seite erscheint erst ab Seite drei", "Zu wenig Inhalt oder zu umkämpfter Begriff", "Spezifischer werden: Leistung plus Ort, Anlass oder Zielgruppe"],
+            ["In der Karte oben erscheinen nur andere Betriebe", "Das Google-Unternehmensprofil fehlt oder ist dünn", "Profil vollständig ausfüllen und um Bewertungen bitten"],
+          ],
+          hinweis: "Auf dem Handy lässt sich die Tabelle waagerecht wischen.",
+        },
+      },
       {
         heading: "Wie wird eine Webseite bei Google gefunden?",
         paragraphs: [
@@ -2102,7 +2166,7 @@ export const ARTICLES: Article[] = [
         ],
       },
       {
-        heading: "Neue Website bei Google sichtbar machen: so wird sie gefunden",
+        heading: "Bei Google gefunden werden: so geht es Schritt für Schritt",
         paragraphs: [
           "Eine neue Website wird bei Google gefunden, wenn drei Dinge zusammenkommen: Google erfährt von ihr, kann sie ohne Hindernis lesen und findet auf ihr Inhalte, die zu dem passen, was Menschen eintippen. Ein Eintragen wie in ein Telefonbuch gibt es nicht. Die Anmeldung in der Search Console kommt dem am nächsten, ersetzt aber die anderen beiden Punkte nicht.",
           "Diese Reihenfolge hat sich bewährt:",
@@ -2164,7 +2228,7 @@ export const ARTICLES: Article[] = [
     ],
     faqs: [
       {
-        q: "Wie werde ich auf Google gefunden?",
+        q: "Wie werde ich bei Google gefunden?",
         a: "Indem Google Ihre Seite kennt, sie lesen darf und auf ihr Inhalte findet, die zu Ihren Suchbegriffen passen. Praktisch heißt das: Search Console einrichten, Sitemap einreichen, für jede Leistung eine eigene Seite mit Leistung und Ort anlegen und das Google-Unternehmensprofil pflegen.",
       },
       {

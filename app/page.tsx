@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState, useEffect, useRef } from "react";
 import Image from "next/image";
 import MaMark from "./_components/ma-mark";
@@ -1689,6 +1690,12 @@ export default function Home() {
                   <p className="text-base leading-relaxed text-slate-300 mb-4 max-w-2xl">
                     Sie stehen auf der Baustelle und können nicht rangehen? Nach etwa 20 Sekunden übernimmt eine freundliche KI-Telefonassistentin, fragt Anliegen, Einsatzort und Dringlichkeit ab und schickt Ihnen die Anfrage sofort aufs Handy. Bewertet mit Grün, Gelb oder Rot, damit Sie sehen, welcher Rückruf sich lohnt.
                   </p>
+                  <p className="text-base leading-relaxed text-slate-300 mb-4 max-w-2xl">
+                    Sie überlegen, ob ein klassischer Telefonservice mit Menschen am Apparat besser zu Ihnen passt?{" "}
+                    <a href="/telefonservice-handwerker" className="font-semibold text-blue-300 underline underline-offset-4 hover:text-blue-200">
+                      Telefonservice für Handwerker im Vergleich
+                    </a>
+                  </p>
                   <div className="flex flex-wrap gap-2 mb-7">
                     {["Ihre Handynummer bleibt", "Keine App", "E-Mail und SMS", "Grün, Gelb, Rot"].map((t) => (
                       <span
@@ -1873,6 +1880,17 @@ export default function Home() {
                     <a href="/suchmaschinenoptimierung#regionen" className="font-semibold text-emerald-400 underline underline-offset-4 hover:text-emerald-300">
                       SEO für Betriebe in Hanau und im Rhein-Main-Gebiet
                     </a>
+                  </p>
+                  <p className="text-base leading-relaxed text-slate-300 mb-4 max-w-2xl">
+                    Ihre Seite taucht bei Google gar nicht auf, oder sie wird gefunden und bringt trotzdem keine Anfragen? Beides können Sie in wenigen Minuten selbst eingrenzen:{" "}
+                    <Link href="/ratgeber/website-nicht-bei-google-gefunden" className="font-semibold text-emerald-400 underline underline-offset-4 hover:text-emerald-300">
+                      bei Google gefunden werden
+                    </Link>{" "}
+                    und{" "}
+                    <a href="/website-bringt-keine-anfragen" className="font-semibold text-emerald-400 underline underline-offset-4 hover:text-emerald-300">
+                      wenn die Website keine Anfragen bringt
+                    </a>
+                    .
                   </p>
                   <div className="flex flex-wrap gap-2 mb-7">
                     {["Lokale SEO", "Google-Unternehmensprofil", "Technische Basis", "Eine Seite je Leistung", "Bewertungen", "Sichtbarkeit in KI-Antworten"].map((t) => (
